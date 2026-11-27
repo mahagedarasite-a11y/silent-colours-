@@ -1,0 +1,9 @@
+{
+  "name": "silent-colours",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev public --kv SC_KV --binding ADMIN_PASSWORD=change-me-now",
+    "deploy": "wrangler pages deploy public"
+  },
+  "devDependencies": { "wrangler": "^4" }
+}
